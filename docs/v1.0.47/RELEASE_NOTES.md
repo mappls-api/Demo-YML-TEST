@@ -1,7 +1,7 @@
-# Mappls iOS SDK 1.0.46
+# Mappls iOS SDK 1.0.47
 
-Documentation: [`docs/v1.0.46/README.md`](docs/v1.0.46/README.md)
+Documentation: [`docs/v1.0.47/README.md`](docs/v1.0.47/README.md)
 
-## Updated SDKs since v1.0.45
+## Updated SDKs since v1.0.46
 
 _No SDK changes in this release._
